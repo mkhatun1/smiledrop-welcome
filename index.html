@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang=en>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>SmileDrop | A little kindness goes a long way.</title>
+<meta name=description content="Having a rough day? Send or receive a short, kind message from a stranger. SmileDrop is coming to iPhone.">
+<style>
+  :root {
+    color-scheme:light dark;
+    --bg:#f3f7fc;
+    --paper:#fff;
+    --ink:#17283d;
+    --muted:#53657a;
+    --accent:#075bb8;
+    --line:#dce6f0
+  }
+  @media(prefers-color-scheme:dark) {
+    :root {
+      --bg:#101722;
+      --paper:#182333;
+      --ink:#e8eff8;
+      --muted:#b5c4d7;
+      --accent:#8dc3ff;
+      --line:#34465c
+    }
+  }
+  * {
+    box-sizing:border-box
+  }
+  body {
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,sans-serif
+  }
+  main {
+    max-width:860px;
+    margin:40px auto;
+    padding:44px 56px;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:22px
+  }
+  header {
+    border-bottom:1px solid var(--line);
+    padding-bottom:24px;
+    margin-bottom:28px
+  }
+  .brand {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:var(--accent);
+    font-weight:750;
+    letter-spacing:.02em
+  }
+  .logo {
+    width:42px;
+    height:42px;
+    background:var(--icon) center 31.5% / 280% auto;
+    border-radius:13px
+  }
+  h1,h2,h3 {
+    line-height:1.22;
+    letter-spacing:-.025em
+  }
+  h1 {
+    font-size:clamp(30px,5vw,44px);
+    margin:18px 0 10px
+  }
+  h2 {
+    margin:30px 0 12px;
+    font-size:clamp(23px,4vw,30px)
+  }
+  p {
+    margin:8px 0;
+    color:var(--muted)
+  }
+  small,footer {
+    font-size:14px;
+    color:var(--muted)
+  }
+  .example {
+    margin:24px 0 34px;
+    padding:22px 26px;
+    background:var(--bg);
+    border:1px solid var(--line);
+    border-radius:16px
+  }
+  blockquote {
+    font-size:20px;
+    line-height:1.5;
+    margin:10px 0 18px
+  }
+  button {
+    background:var(--accent);
+    color:var(--paper);
+    border:0;
+    border-radius:12px;
+    padding:11px 17px;
+    font:inherit;
+    font-weight:650;
+    cursor:pointer
+  }
+  .steps {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    text-align:center;
+    margin:28px 0
+  }
+  .phone {
+    width:min(100%,201px);
+    aspect-ratio:201/431;
+    background:var(--screens) var(--x) 85.94% / 770.15% auto;
+    margin:auto;
+    border-radius:16px;
+    box-shadow:0 6px 18px #1029581c
+  }
+  h3 {
+    margin:20px 0 8px;
+    font-size:18px
+  }
+  article p {
+    font-size:15px
+  }
+  footer {
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px
+  }
+  footer {
+    margin-top:36px;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+    justify-content:space-between
+  }
+  @media(max-width:600px) {
+    main {
+      margin:0;
+      padding:28px 22px;
+      border:0;
+      border-radius:0
+    }
+    .steps {
+      grid-template-columns:1fr;
+      gap:32px
+    }
+    article p {
+      max-width:310px;
+      margin:auto
+    }
+    .example {
+      padding:18px
+    }
+    blockquote {
+      font-size:18px
+    }
+  }
+</style>
+<body style="--icon:url(images/logo.png);--screens:url(images/screens.png)">
+
+<main>
+<header>
+<div class="brand">
+<span class="logo">
+</span>SmileDrop</div>
+<h1>A little kindness goes a long way.</h1>
+<p>Coming to iPhone</p>
+</header>
+<h2>Having a rough day? Need a little encouragement?</h2>
+<p>Open a kind note from a stranger without having to explain what happened. On a good day, you can write one for someone else.</p>
+<div class="example">
+<small>Sample SmileDrop</small>
+<blockquote aria-live="polite">“You can sit in the car a little longer. You don’t owe anyone a smile when you walk in.”</blockquote>
+<button type="button" onclick="nextNote()">Read another sample</button>
+</div>
+<section>
+<h2>How SmileDrop works</h2>
+<div class=steps>
+<article>
+<div class=phone style="--x:2.08%" role=img aria-label="Happy, unsure or low options">
+</div>
+<h3>How are you feeling?</h3>
+<p>Choose happy, unsure or low. You can leave the rest of the story to yourself.</p>
+</article>
+<article>
+<div class=phone style="--x:59.69%" role=img aria-label="An encouraging note with optional appreciation replies">
+</div>
+<h3>Need a kind word?</h3>
+<p>Find a Smile Match and open a note from a stranger. Send a quick thank-you if you’d like.</p>
+</article>
+<article>
+<div class=phone style="--x:78.91%" role=img aria-label="Send a Smile Drop screen">
+</div>
+<h3>Have a little to give?</h3>
+<p>Choose a message or write your own in 200 characters or less. A stranger gets to read it.</p>
+</article>
+</div>
+</section>
+
+<h2>Just a note between strangers.</h2>
+<p>No likes, no follows, no ongoing chat. You can enjoy a kind message and go on with your day.</p>
+<footer>
+<div>SmileDrop — Share Kindness.<br>A product of Intellect LLC.</div>
+</footer>
+</main>
+<script>
+  const notes = [
+    'If you’re starting over, I hope you give yourself the patience you’d give a beginner.',
+    'You’re allowed to be proud of something that took you a long time to do.',
+    'One awkward moment doesn’t get to tell your whole story.',
+    'You can sit in the car a little longer. You don’t owe anyone a smile when you walk in.'
+  ];
+  let i = 0;
+  function nextNote() {
+    document.querySelector('blockquote').textContent='“'+notes[i++%notes.length]+'”';
+  }
+</script>
+</body>
+</html>
